@@ -1,0 +1,35 @@
+{
+  "questions": [
+    {
+      "questionId": "Q1",
+      "questionLabel": "Has the organization identified and assessed risks related to unauthorized access, disclosure, or loss of patient health information?",
+      "responseType": "yes/no + explanation",
+      "questionDescription": "Confirm whether risks to PHI are identified and assessed.",
+      "evidence_url": "https://www.swhealth.ne.gov/pdfs/featuredtopics/COVID-19/Healthcare/HIPAA_and_Emergencies_SWNPHD.pdf"
+    },
+    {
+      "questionId": "Q24",
+      "questionLabel": "Is your company certified with ISO 45001 or any other health & safety management system (e.g. Bizsafe Star) or equivalent?",
+      "responseType": "yes/no + explanation",
+      "questionDescription": "Confirm whether the company has a valid health and safety certification such as ISO 45001, Bizsafe, or an equivalent standard."
+    },
+    {
+      "questionId": "Q25",
+      "questionLabel": "Does your company have a Whistleblowing policy?",
+      "responseType": "yes/no + explanation",
+      "questionDescription": "Confirm whether the company has a formal whistleblowing policy for reporting unethical or improper behavior"
+    },
+    {
+      "questionId": "Q9001_DIRECT",
+      "questionLabel": "Is Matrix Quality Verification Services Pvt. Ltd. certified with ISO 9001:2015 for its quality management system?",
+      "responseType": "yes/no ",
+      "questionDescription": "Confirm whether the company holds a valid ISO 9001:2015 Quality Management System certification."
+    },
+    {
+      "questionId": "Q_TRAINING_2",
+      "questionLabel": "What workplace or professional training has Babu Ganesan completed according to the provided certificate?",
+      "responseType": "free text",
+      "questionDescription": "Extract and summarize the workplace or professional training details, including program name, issuing authority, and any relevant dates, from the certificate."
+    }
+  ]
+}
