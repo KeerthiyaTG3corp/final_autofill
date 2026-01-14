@@ -1,0 +1,4 @@
+# Secrets
+credentials/gdrive_service_account.json
+credentials/*.json
+.env
